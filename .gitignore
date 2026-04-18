@@ -1,0 +1,22 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env
+.env.*
+
+# OS files
+.DS_Store
+
+# Model and data artifacts
+/data/house_prices.csv
+/model/house_price_model.pkl
+
+# Streamlit cache
+.streamlit/
